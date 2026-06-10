@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Bi.Art Personalizados | Festas Inesquecíveis</title>
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ÁUDIOS -->
+    <audio id="som-magica" src="som-magica.mp3"></audio>
+    <audio id="som-papel" src="som-papel.mp3"></audio>
+    <audio id="som-pop" src="som-pop.mp3"></audio>
+
+    <!-- FUNDO AMBIENTE -->
+    <div class="ambient-background">
+        <div class="glow-blob glow-1"></div>
+        <div class="glow-blob glow-2"></div>
+        <div class="glow-blob glow-3"></div>
+    </div>
+
+    <!-- TRAÇADOS CURVOS E AVIÕES DE PAPEL (MÁGICA DE FUNDO) -->
+    <div id="airplane-curved">
+        <svg viewBox="0 0 1000 2000" preserveAspectRatio="xMidYMid slice" class="flight-svg">
+            <path id="curvePath1" d="M -100,100 C 300,50 600,600 1100,300 C 1300,100 800,1500 -100,1800" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="2" stroke-dasharray="10 10"/>
+            <g><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" fill="var(--blue)" stroke="#fff" stroke-width="1" transform="scale(2) translate(-12, -12)"/><animateMotion dur="25s" repeatCount="indefinite" rotate="auto"><mpath href="#curvePath1"/></animateMotion></g>
+            
+            <path id="curvePath2" d="M 1100,500 C 700,400 200,900 -100,700" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="2" stroke-dasharray="10 10"/>
+            <g><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" fill="var(--pink)" stroke="#fff" stroke-width="1" transform="scale(1.5) translate(-12, -12)"/><animateMotion dur="18s" repeatCount="indefinite" rotate="auto"><mpath href="#curvePath2"/></animateMotion></g>
+
+            <path id="curvePath3" d="M -50,1200 C 400,1400 800,800 1200,1000" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="2" stroke-dasharray="10 10"/>
+            <g><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" fill="var(--yellow)" stroke="#fff" stroke-width="1" transform="scale(1.8) translate(-12, -12)"/><animateMotion dur="22s" repeatCount="indefinite" rotate="auto"><mpath href="#curvePath3"/></animateMotion></g>
+
+            <path id="curvePath4" d="M 1200,1800 C 800,1900 300,1600 -100,1400" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="2" stroke-dasharray="10 10"/>
+            <g><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" fill="var(--green)" stroke="#fff" stroke-width="1" transform="scale(1.2) translate(-12, -12)"/><animateMotion dur="15s" repeatCount="indefinite" rotate="auto"><mpath href="#curvePath4"/></animateMotion></g>
+        </svg>
+    </div>
+
+    <!-- FIGURINHAS DA AQUARELA E DECORATIVAS -->
+    <div id="global-stickers">
+        <div class="sticker drag-item sticker-sun" data-sound="som-magica"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="25" fill="var(--yellow)" stroke="#fff" stroke-width="3"/><path d="M50 10 L50 20 M50 90 L50 80 M10 50 L20 50 M90 50 L80 50 M22 22 L30 30 M78 78 L70 70 M22 78 L30 70 M78 22 L70 30" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></div>
+        <div class="sticker drag-item sticker-castle" data-sound="som-magica"><svg viewBox="0 0 100 100"><path d="M20 85 L80 85 L80 50 L65 50 L65 65 L55 65 L55 40 L45 40 L45 65 L35 65 L35 50 L20 50 Z" fill="var(--blue)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M25 50 L25 30 L35 50 Z M50 40 L50 20 L60 20 L60 40 Z" fill="var(--orange)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg></div>
+        <div class="sticker drag-item sticker-plane-static" data-sound="som-papel"><svg viewBox="0 0 100 100"><path d="M10 50 L90 10 L60 90 L50 60 Z" fill="var(--green)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M90 10 L50 60 L30 75 Z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg></div>
+        <div class="sticker drag-item sticker-boat" data-sound="som-papel"><svg viewBox="0 0 100 100"><path d="M10 65 L90 65 L50 25 Z" fill="var(--pink)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M10 65 L50 85 L90 65 Z" fill="var(--purple)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><line x1="50" y1="25" x2="50" y2="85" stroke="#fff" stroke-width="3"/></svg></div>
+
+        <div class="sticker drag-item sticker-kite" data-sound="som-magica"><svg viewBox="0 0 100 100"><path d="M50 10 L80 40 L50 90 L20 40 Z" fill="var(--orange)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><line x1="20" y1="40" x2="80" y2="40" stroke="#fff" stroke-width="3"/><line x1="50" y1="10" x2="50" y2="90" stroke="#fff" stroke-width="3"/><path d="M50 90 Q 60 110 50 130" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="4 4"/></svg></div>
+        <div class="sticker drag-item sticker-heart" data-sound="som-pop"><svg viewBox="0 0 100 100"><path d="M50 90 L15 50 A 20 20 0 0 1 50 30 A 20 20 0 0 1 85 50 Z" fill="var(--pink)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg></div>
+        <div class="sticker drag-item sticker-star" data-sound="som-magica"><svg viewBox="0 0 100 100"><path d="M50 10 L60 40 L95 40 L70 60 L80 90 L50 70 L20 90 L30 60 L5 40 L40 40 Z" fill="var(--yellow)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg></div>
+        <div class="sticker drag-item sticker-pencil" data-sound="som-papel"><svg viewBox="0 0 100 100"><path d="M10 90 L25 85 L75 25 L65 15 L15 75 Z" fill="var(--yellow)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M75 25 L85 15 L75 5 Z" fill="var(--pink)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M10 90 L20 70 L30 80 Z" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg></div>
+
+        <div class="drop-rain drop-1"><svg viewBox="0 0 100 100"><path d="M50 15 C50 15 80 50 80 65 A30 30 0 1 1 20 65 C20 50 50 15 50 15 Z" fill="var(--blue)"/></svg></div>
+        <div class="drop-rain drop-2"><svg viewBox="0 0 100 100"><path d="M50 15 C50 15 80 50 80 65 A30 30 0 1 1 20 65 C20 50 50 15 50 15 Z" fill="var(--pink)"/></svg></div>
+        <div class="drop-rain drop-3"><svg viewBox="0 0 100 100"><path d="M50 15 C50 15 80 50 80 65 A30 30 0 1 1 20 65 C20 50 50 15 50 15 Z" fill="var(--yellow)"/></svg></div>
+    </div>
+
+    <!-- MODAL LIGHTBOX PARA IMAGENS -->
+    <div id="image-modal" class="modal-lightbox">
+        <span class="close-modal">&times;</span>
+        <img class="modal-lightbox-content" id="modal-img">
+    </div>
+
+    <!-- Header / Menu COM O LOGO ANTIGO MANTIDO -->
+    <header id="header">
+        <div class="container navbar">
+            <div class="logo">
+                <a href="#inicio"><img src="logo_bi_art.png" alt="Bi.Art" class="logo-img"></a>
+            </div>
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#inicio" class="nav-link">Início</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre Mim</a></li>
+                    <li><a href="#produtos-convites" class="nav-link">Convites</a></li>
+                    <li><a href="#produtos-topos" class="nav-link">Topo de Bolo</a></li>
+                    <li><a href="#produtos-kits" class="nav-link">Kit Festa</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle" id="mobile-menu"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- WRAPPER PARA EVITAR QUALQUER OVERFLOW MOBILE -->
+    <main style="overflow-x: hidden; width: 100%;">
+        
+        <!-- SEÇÃO HERO: LOGO ANIMADO MAIOR + SEARCH ESTILO GOOGLE ABAIXO -->
+        <section id="inicio" class="hero search-hero bg-transparent">
+            <!-- ANIMAÇÃO DO LOGO BI.ART USANDO PNGS SEPARADOS -->
+            <div class="main-logo-animation">
+                <img src="b.png" alt="B" class="anim-letter lb">
+                <div class="anim-i-wrapper">
+                    <img src="crown.png" alt="Coroa" class="anim-crown">
+                    <img src="i.png" alt="I" class="anim-letter li">
+                </div>
+                <img src="ponto.png" alt="." class="anim-letter lp">
+                <img src="a.png" alt="A" class="anim-letter la">
+                <img src="R.png" alt="R" class="anim-letter lr">
+                <img src="t.png" alt="T" class="anim-letter lt">
+            </div>
+
+            <div class="container hero-content zoom-on-scroll delay-1" style="margin-top: 20px;">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <span class="search-text">Bi.Art|</span>
+                </div>
+                <div class="ai-overview">
+                    <div class="ai-header">
+                        <i class="fas fa-sparkles"></i> Visão geral criada por IA
+                    </div>
+                    <p class="ai-text">
+                        Olá, seja bem vindo(a) à Bi.Art! Desfrute de um universo rico em <span class="highlight">criatividade, possibilidades e sonhos,</span> e prepare-se para uma jornada incrível conosco. Cada pedacinho da Bi.Art foi pensado com muito amor e carinho <span class="highlight">especialmente para você.</span>
+                    </p>
+                </div>
+                <div class="search-result">
+                    <div class="result-header">
+                        <img src="logo_bi_art.png" class="result-icon" alt="Bi.Art">
+                        <div class="result-url">
+                            <span class="url-title">Bi.Art</span>
+                            <span class="url-link">https://www.bi.art.com.br/VAMOS LÁ?</span>
+                        </div>
+                    </div>
+                    <a href="#produtos-convites" class="result-title">Catálogo Bi.Art - Aventure-se no nosso mundo</a>
+                    <p class="result-desc">Nas páginas abaixo você pode dar uma olhada em nosso catálogo e descobrir um universo mágico e único do mundo dos personalizados.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: SOBRE O VICTOR -->
+        <section id="sobre" class="produtos bg-transparent">
+            <div class="container">
+                <div class="section-title zoom-on-scroll delay-0">
+                    <h2 class="category-main-title color-blue" style="font-size: 2.5rem; text-transform: uppercase;">Sobre Mim</h2>
+                </div>
+                <div class="about-flex-container zoom-on-scroll delay-1">
+                    <div class="about-image-side">
+                        <div class="about-static-glow"></div>
+                        <img src="victor.png" alt="Victor - Fundador" class="victor-img" onerror="this.style.display='none';">
+                        <div class="victor-fade-bottom"></div>
+                    </div>
+                    <div class="about-text-side">
+                        <h3 class="about-greeting color-blue">Olá, eu sou o Victor!</h3>
+                        <p class="about-text-content">
+                            Sou o fundador da <strong style="color: #fff;">Bi.Art Personalizados</strong>. Meu objetivo é transformar sonhos em papel, trazendo criatividade e muito carinho para cada detalhe da sua comemoração.
+                            <br><br>
+                            Trabalhamos com dedicação e atenção aos detalhes para garantir que seu evento seja único, com artes exclusivas e um acabamento impecável. Seja muito bem-vindo ao nosso universo mágico!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: CONVITES -->
+        <section id="produtos-convites" class="produtos bg-transparent">
+            <div class="container">
+                <div class="section-title zoom-on-scroll delay-0">
+                    <img src="convites_bi_art.png" alt="Convites Personalizados" class="title-png">
+                </div>
+                <p class="section-description zoom-on-scroll delay-0">
+                    Convites incríveis, 100% personalizados para encantar seus convidados desde o primeiro momento. Enviados em PDF de alta resolução, simples ou interativos. Clique nas imagens para ampliar.
+                </p>
+
+                <div class="gallery-clean-grid">
+                    <div class="gallery-clean-item zoom-on-scroll delay-1">
+                        <img src="convite_bi.jpg" alt="Convite Simples" class="zoomable-img" onerror="this.src='simples.jpg';">
+                        <div class="gallery-clean-info">
+                            <h4 class="color-pink" style="font-size: 1.3rem; margin-bottom: 5px;">Personalizado Simples</h4>
+                            <span class="price-clean color-pink">R$ 15,00</span>
+                            <a href="https://wa.me/5598989235640?text=Olá!%20Gostaria%20de%20encomendar%20o%20Convite%20Personalizado%20Simples." target="_blank" class="btn-wa-product"><i class="fab fa-whatsapp"></i> Pedir este</a>
+                        </div>
+                    </div>
+
+                    <div class="gallery-clean-item zoom-on-scroll delay-2">
+                        <img src="convite_2.jpg" alt="Convite Interativo" class="zoomable-img" onerror="this.style.display='none';">
+                        <div class="gallery-clean-info">
+                            <h4 class="color-pink" style="font-size: 1.3rem; margin-bottom: 5px;">Personalizado Interativo</h4>
+                            <span class="price-clean color-pink">R$ 20,00</span>
+                            <a href="https://wa.me/5598989235640?text=Olá!%20Gostaria%20de%20encomendar%20o%20Convite%20Interativo." target="_blank" class="btn-wa-product"><i class="fab fa-whatsapp"></i> Pedir este</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: TOPO DE BOLO -->
+        <section id="produtos-topos" class="produtos bg-transparent">
+            <div class="container">
+                <div class="section-title zoom-on-scroll delay-0">
+                    <img src="topo_de_bolo_bi.png" alt="Topo de Bolo Personalizado" class="title-png">
+                </div>
+                <p class="section-description zoom-on-scroll delay-0">
+                    Topos de bolo criativos, em camadas ou shaker, feitos com o melhor papel fotográfico para garantir que o momento do parabéns seja inesquecível. Clique para ampliar.
+                </p>
+
+                <div class="gallery-clean-grid">
+                    <div class="gallery-clean-item zoom-on-scroll delay-1">
+                        <img src="simples.jpg" alt="Topo Simples" class="zoomable-img" onerror="this.style.display='none';">
+                        <div class="gallery-clean-info">
+                            <h4 class="color-purple" style="font-size: 1.3rem; margin-bottom: 5px;">Personalizado Simples</h4>
+                            <span class="price-clean color-purple">R$ 15,00</span>
+                            <a href="https://wa.me/5598989235640?text=Olá!%20Gostaria%20de%20encomendar%20o%20Topo%20Simples." target="_blank" class="btn-wa-product bg-purple-btn"><i class="fab fa-whatsapp"></i> Pedir este</a>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-clean-item zoom-on-scroll delay-2">
+                        <img src="camadas.jpg" alt="Topo Camadas" class="zoomable-img" onerror="this.style.display='none';">
+                        <div class="gallery-clean-info">
+                            <h4 class="color-purple" style="font-size: 1.3rem; margin-bottom: 5px;">Em Camadas</h4>
+                            <span class="price-clean color-purple">R$ 22,00</span>
+                            <a href="https://wa.me/5598989235640?text=Olá!%20Gostaria%20de%20encomendar%20o%20Topo%20em%20Camadas." target="_blank" class="btn-wa-product bg-purple-btn"><i class="fab fa-whatsapp"></i> Pedir este</a>
+                        </div>
+                    </div>
+
+                    <div class="gallery-clean-item zoom-on-scroll delay-3">
+                        <img src="shaker.jpg" alt="Topo Shaker" class="zoomable-img" onerror="this.style.display='none';">
+                        <div class="gallery-clean-info">
+                            <h4 class="color-purple" style="font-size: 1.3rem; margin-bottom: 5px;">Topo Shaker</h4>
+                            <span class="price-clean color-purple">R$ 30,00</span>
+                            <a href="https://wa.me/5598989235640?text=Olá!%20Gostaria%20de%20encomendar%20o%20Topo%20Shaker." target="_blank" class="btn-wa-product bg-purple-btn"><i class="fab fa-whatsapp"></i> Pedir este</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: KIT FESTA -->
+        <section id="produtos-kits" class="produtos bg-transparent">
+            <div class="container">
+                <div class="section-title zoom-on-scroll delay-0">
+                    <img src="kit_festa_bi_art.png" alt="Kit Festa Personalizado" class="title-png" onerror="this.style.display='none';">
+                </div>
+                
+                <p class="section-description zoom-on-scroll delay-0">
+                    Nossos Kits trazem tudo o que você precisa para decorar a mesa de forma harmônica e exclusiva, montados com carinho para o seu tema.
+                </p>
+
+                <div class="alert-box border-vibrant zoom-on-scroll delay-0" style="margin-bottom: 50px;">
+                    <i class="fas fa-exclamation-circle color-yellow"></i>
+                    <p><strong>Aviso Importante:</strong> Todos os itens (caixinhas) dos kits são enviadas vazias.</p>
+                </div>
+
+                <h3 class="subsection-title color-orange text-center mb-4 zoom-on-scroll delay-0">Kits Bronze</h3>
+                <div class="grid-3 mb-4">
+                    <div class="product-card card-3d border-orange card-text-only zoom-on-scroll delay-1">
+                        <div class="product-header">
+                            <h3>Kit Bronze 1</h3>
+                            <span class="price-inline color-orange">R$ 35,00</span>
+                        </div>
+                        <p class="items-count">Tema 100% personalizado<br>Contém 14 itens:</p>
+                        <ul class="features">
+                            <li>• 1 topper de bolo;</li>
+                            <li>• 2 caixa bala;</li>
+                            <li>• 3 caixa milk;</li>
+                            <li>• 3 caixa pirâmide;</li>
+                            <li>• 5 porta bis.</li>
+                        </ul>
+                        <a href="https://wa.me/5598989235640?text=Olá!" target="_blank" class="btn-wa-product"><i class="fab fa-whatsapp"></i> Encomendar</a>
+                    </div>
+                    
+                    <div class="product-card card-3d border-orange card-text-only zoom-on-scroll delay-2">
+                        <div class="product-header">
+                            <h3>Kit Bronze 2</h3>
+                            <span class="price-inline color-orange">R$ 45,00</span>
+                        </div>
+                        <p class="items-count">Tema 100% personalizado<br>Contém 29 itens:</p>
+                        <ul class="features">
+                            <li>• 2 topper de bolo;</li>
+                            <li>• 5 caixa bala;</li>
+                            <li>• 7 caixa milk;</li>
+                            <li>• 7 caixa pirâmide;</li>
+                            <li>• 8 porta bis.</li>
+                        </ul>
+                        <a href="https://wa.me/5598989235640?text=Olá!" target="_blank" class="btn-wa-product"><i class="fab fa-whatsapp"></i> Encomendar</a>
+                    </div>
+
+                    <div class="product-card card-3d border-orange card-text-only zoom-on-scroll delay-3">
+                        <div class="product-header">
+                            <h3>Kit Bronze 3</h3>
+                            <span class="price-inline color-orange">R$ 60,00</span>
+                        </div>
+                        <p class="items-count">Tema 100% personalizado<br>Contém 47 itens:</p>
+                        <ul class="features">
+                            <li>• 4 topper de bolo;</li>
+                            <li>• 8 caixa bala;</li>
+                            <li>• 10 caixa milk;</li>
+                            <li>• 10 caixa pirâmide;</li>
+                            <li>• 15 porta bis.</li>
+                        </ul>
+                        <a href="https://wa.me/5598989235640?text=Olá!" target="_blank" class="btn-wa-product"><i class="fab fa-whatsapp"></i> Encomendar</a>
+                    </div>
+                </div>
+
+                <h3 class="subsection-title color-gray text-center mt-5 mb-4 zoom-on-scroll delay-0">Kits Prata</h3>
+                <div class="grid-3 mb-4">
+                    <div class="product-card card-3d border-gray card-text-only zoom-on-scroll delay-1">
+                        <div class="product-header">
+                            <h3>Kit Prata 1</h3>
+                            <span class="price-inline color-gray">R$ 50,00</span>
+                        </div>
+                        <p class="items-count">Tema 100% personalizado<br>Contém 20 itens:</p>
+                        <ul class="features">
+                            <li>• 2 topper de bolo;</li>
+                            <li>• 2 caixa bala;</li>
+                            <li>• 3 caixa milk;</li>
+                            <li>• 3 caixa pirâmide;</li>
+                            <li>• 3 caixa Sushi;</li>
+                            <li>• 7 porta bis.</li>
+                        </ul>
+                        <a href="https://wa.me/5598989235640" target="_blank" class="btn-wa-product border-gray-btn"><i class="fab fa-whatsapp"></i> Encomendar</a>
+                    </div>
+                    
+                    <div class="product-card card-3d border-gray card-text-only zoom-on-scroll delay-2">
+                        <div class="product-header">
+                            <h3>Kit Prata 2</h3>
+                            <span class="price-inline color-gray">R$ 80,00</span>
+                        </div>
+                        <p class="items-count">Tema 100% personalizado<br>Contém 38 itens:</p>
+                        <ul class="features">
+                            <li>• 3 topper de bolo;</li>
+                            <li>• 5 caixa bala;</li>
+                            <li>• 6 caixa milk;</li>
+                            <li>• 6 caixa pirâmide;</li>
+                            <li>• 6 caixa Sushi;</li>
+                            <li>• 12 porta bis.</li>
+                        </ul>
+                        <a href="https://wa.me/5598989235640" target="_blank" class="btn-wa-product border-gray-btn"><i class="fab fa-whatsapp"></i> Encomendar</a>
+                    </div>
+
+                    <div class="product-card card-3d border-gray card-text-only zoom-on-scroll delay-3">
+                        <div class="product-header">
+                            <h3>Kit Prata 3</h3>
+                            <span class="price-inline color-gray">R$ 130,00</span>
+                        </div>
+                        <p class="items-count">Tema 100% personalizado<br>Contém 62 itens:</p>
+                        <ul class="features">
+                            <li>• 4 topper de bolo;</li>
+                            <li>• 8 caixa bala;</li>
+                            <li>• 10 caixa milk;</li>
+                            <li>• 10 caixa pirâmide;</li>
+                            <li>• 10 caixa Sushi;</li>
+                            <li>• 15 porta bis.</li>
+                        </ul>
+                        <a href="https://wa.me/5598989235640" target="_blank" class="btn-wa-product border-gray-btn"><i class="fab fa-whatsapp"></i> Encomendar</a>
+                    </div>
+                </div>
+
+                <h3 class="subsection-title color-yellow text-center mt-5 mb-4 zoom-on-scroll delay-0">Kit Gold (Tudão)</h3>
+                <div class="grid-1 mb-4 zoom-on-scroll delay-1">
+                    <div class="product-card card-3d border-yellow gold-card card-text-only">
+                        <div class="product-header">
+                            <h3 style="color: var(--yellow);">Kit Gold (Tudão)</h3>
+                            <span class="price-inline" style="color: var(--yellow);">R$ 180,00</span>
+                        </div>
+                        <p class="items-count" style="color: var(--yellow);">Tema 100% personalizado<br>Contém 61 itens premium:</p>
+                        <ul class="features grid-features">
+                            <li>• 1 bandeirola (até 8 letras);</li>
+                            <li>• 3 painéis A4;</li>
+                            <li>• 3 topper de bolo;</li>
+                            <li>• 10 caixa bala;</li>
+                            <li>• 10 caixa milk;</li>
+                            <li>• 10 caixa pirâmide;</li>
+                            <li>• 10 caixa Sushi;</li>
+                            <li>• 15 porta bis.</li>
+                        </ul>
+                        <a href="https://wa.me/5598989235640" target="_blank" class="btn-wa-product" style="background: var(--yellow); color: #000;"><i class="fab fa-whatsapp"></i> Quero o Kit Gold!</a>
+                    </div>
+                </div>
+
+                <!-- SEÇÃO ITENS AVULSOS COM IMAGENS INTEIRAS, FORA DE CARDS (LIMPA) -->
+                <h3 class="subsection-title color-blue text-center mt-5 mb-4 zoom-on-scroll delay-0">Itens Avulsos do Kit Festa</h3>
+                <div class="gallery-clean-grid-4">
+                    
+                    <div class="gallery-clean-item zoom-on-scroll delay-1">
+                        <img src="caixa_milk.webp" alt="Caixa Milk" class="zoomable-img avulso-zoom-img" onerror="this.src='simples.jpg';">
+                        <div class="gallery-clean-info">
+                            <span class="avulso-title" style="display: block; font-size: 1.1rem; color: #fff;">Caixa Milk</span>
+                            <strong class="price-clean color-yellow" style="font-size: 1.2rem;">R$ 3,80 uni.</strong>
+                            <a href="https://wa.me/5598989235640?text=Olá!%20Gostaria%20de%20pedir%20Caixas%20Milk." target="_blank" class="btn-wa-product"><i class="fab fa-whatsapp"></i> Pedir</a>
+                        </div>
+                    </div>
+
+                    <div class="gallery-clean-item zoom-on-scroll delay-2">
+                        <img src="caixa_piramide.avif" alt="Caixa Pirâmide" class="zoomable-img avulso-zoom-img" onerror="this.src='simples.jpg';">
+                        <div class="gallery-clean-info">
+                            <span class="avulso-title" style="display: block; font-size: 1.1rem; color: #fff;">Caixa Pirâmide</span>
+                            <strong class="price-clean color-yellow" style="font-size: 1.2rem;">R$ 3,80 uni.</strong>
+                            <a href="https://wa.me/5598989235640?text=Olá!%20Gostaria%20de%20pedir%20Caixas%20Pirâmide." target="_blank" class="btn-wa-product"><i class="fab fa-whatsapp"></i> Pedir</a>
+                        </div>
+                    </div>
+
+                    <div class="gallery-clean-item zoom-on-scroll delay-3">
+                        <img src="caixa_bala.jpg" alt="Caixa Bala" class="zoomable-img avulso-zoom-img" onerror="this.src='simples.jpg';">
+                        <div class="gallery-clean-info">
+                            <span class="avulso-title" style="display: block; font-size: 1.1rem; color: #fff;">Caixa Bala</span>
+                            <strong class="price-clean color-yellow" style="font-size: 1.2rem;">R$ 3,90 uni.</strong>
+                            <a href="https://wa.me/5598989235640?text=Olá!%20Gostaria%20de%20pedir%20Caixas%20Bala." target="_blank" class="btn-wa-product"><i class="fab fa-whatsapp"></i> Pedir</a>
+                        </div>
+                    </div>
+
+                    <div class="gallery-clean-item zoom-on-scroll delay-4">
+                        <img src="caixa_sushi.jpg" alt="Caixa Sushi" class="zoomable-img avulso-zoom-img" onerror="this.src='simples.jpg';">
+                        <div class="gallery-clean-info">
+                            <span class="avulso-title" style="display: block; font-size: 1.1rem; color: #fff;">Caixa Sushi</span>
+                            <strong class="price-clean color-yellow" style="font-size: 1.2rem;">R$ 3,90 uni.</strong>
+                            <a href="https://wa.me/5598989235640?text=Olá!%20Gostaria%20de%20pedir%20Caixas%20Sushi." target="_blank" class="btn-wa-product"><i class="fab fa-whatsapp"></i> Pedir</a>
+                        </div>
+                    </div>
+
+                    <div class="gallery-clean-item zoom-on-scroll delay-1">
+                        <img src="painela4.jpg" alt="Painel A4" class="zoomable-img avulso-zoom-img" onerror="this.src='simples.jpg';">
+                        <div class="gallery-clean-info">
+                            <span class="avulso-title" style="display: block; font-size: 1.1rem; color: #fff;">Painel A4</span>
+                            <strong class="price-clean color-yellow" style="font-size: 1.2rem;">R$ 3,00 uni.</strong>
+                            <a href="https://wa.me/5598989235640?text=Olá!%20Gostaria%20de%20pedir%20Painel%20A4." target="_blank" class="btn-wa-product"><i class="fab fa-whatsapp"></i> Pedir</a>
+                        </div>
+                    </div>
+
+                    <div class="gallery-clean-item zoom-on-scroll delay-2">
+                        <img src="Topper_doces.jpg" alt="Topper de Doce" class="zoomable-img avulso-zoom-img" onerror="this.src='simples.jpg';">
+                        <div class="gallery-clean-info">
+                            <span class="avulso-title" style="display: block; font-size: 1.1rem; color: #fff;">Topper de Doce</span>
+                            <strong class="price-clean color-yellow" style="font-size: 1.2rem;">R$ 2,50 uni.</strong>
+                            <a href="https://wa.me/5598989235640?text=Olá!%20Gostaria%20de%20pedir%20Topper%20de%20Doce." target="_blank" class="btn-wa-product"><i class="fab fa-whatsapp"></i> Pedir</a>
+                        </div>
+                    </div>
+
+                    <div class="gallery-clean-item zoom-on-scroll delay-3">
+                        <img src="bandeirola.jpg" alt="Bandeirola" class="zoomable-img avulso-zoom-img" onerror="this.src='simples.jpg';">
+                        <div class="gallery-clean-info">
+                            <span class="avulso-title" style="display: block; font-size: 1.1rem; color: #fff;">Bandeirola</span>
+                            <strong class="price-clean color-yellow" style="font-size: 1.2rem;">R$ 10,00 (até 8)</strong>
+                            <a href="https://wa.me/5598989235640?text=Olá!%20Gostaria%20de%20pedir%20Bandeirola." target="_blank" class="btn-wa-product"><i class="fab fa-whatsapp"></i> Pedir</a>
+                        </div>
+                    </div>
+
+                    <div class="gallery-clean-item zoom-on-scroll delay-4">
+                        <img src="porta_bis.jpg" alt="Porta Bis" class="zoomable-img avulso-zoom-img" onerror="this.src='simples.jpg';">
+                        <div class="gallery-clean-info">
+                            <span class="avulso-title" style="display: block; font-size: 1.1rem; color: #fff;">Porta Bis</span>
+                            <strong class="price-clean color-yellow" style="font-size: 1.2rem;">R$ 2,90 uni.</strong>
+                            <a href="https://wa.me/5598989235640?text=Olá!%20Gostaria%20de%20pedir%20Porta%20Bis." target="_blank" class="btn-wa-product"><i class="fab fa-whatsapp"></i> Pedir</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato / CTA -->
+        <section id="contato" class="cta">
+            <div class="container text-center zoom-on-scroll">
+                <img src="catalogo_bi_art.png" alt="Catálogo" class="title-png" style="margin-bottom: 20px;" onerror="this.style.display='none';">
+                <p>Lembre-se!<br>Em caso de dúvidas entre em contato com a gente através das nossas redes sociais e chats.</p>
+                <div class="contact-links-box">
+                    <a href="https://wa.me/5598989235640" target="_blank" class="contact-tag bg-green"><i class="fab fa-whatsapp"></i> (98) 98923-5640</a>
+                    <a href="https://instagram.com/bi.art.personalizados" target="_blank" class="contact-tag bg-gradient-insta"><i class="fab fa-instagram"></i> @BI.ART.PERSONALIZADOS</a>
+                    <a href="mailto:bi.artpersonalizado@gmail.com" class="contact-tag bg-gradient-mail"><i class="fas fa-envelope"></i> BI.ARTPERSONALIZADO@GMAIL.COM</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER COM NOME E SITE PROTEGIDO -->
+    <footer>
+        <div class="container footer-content text-center">
+            <div class="footer-brand" style="margin: 0 auto;">
+                <img src="logo_bi_art.png" alt="Bi.Art" class="logo-img" style="max-height: 40px; opacity: 0.5;" onerror="this.style.display='none';">
+                <p style="margin-top: 15px; font-size: 0.85rem; color: #888;">© 2024 Bi.Art Personalizados. Todos os direitos reservados.</p>
+                <p style="margin-top: 5px; font-size: 0.75rem; color: #555;"><i class="fas fa-shield-alt"></i> Site Protegido | Desenvolvido por Lucas Gabriel</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
